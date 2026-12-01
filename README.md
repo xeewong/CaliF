@@ -4,31 +4,31 @@
 
 ## Qualitative Comparisons
 
-Click a preview to open its MP4. Focal lengths are the 35 mm equivalents recorded in the source photographs, listed as **ultra-wide / main / telephoto**. The × labels below describe magnification **within a photograph**: 1× is its full ultra-wide field, not the phone's main-camera zoom setting.
+Each preview starts with the phone itself. Arrows connect its three lenses to their original photographs; the clip then shows the fused view and zooms into it. Click a preview for its full MP4. Focal lengths are **35 mm equivalents**, listed as **ultra-wide / main / telephoto**. Here **1×** means the full ultra-wide field of view.
 
 ### iPhone 18 Pro Max — Sports field
 
-**14 / 24 / 100 mm.** The ultra-wide photograph (left) and CaliF result (right) follow the same path. From the full view, zoom to the portrait at **41×**, return to the field, then inspect the windows at **22×** and the goal net at **21×**.
+**14 / 24 / 100 mm.** Follow the numbered lenses to the three views of the field, then to the full CaliF photograph. The ultra-wide original (left) and the result (right) follow the same zoom path: the portrait at **41×**, the windows at **22×**, and the goal net at **21×**, returning to the full view between stops.
 
-[![Matched zoom on the sports field](media/iphone-18-pro-max.gif)](demo.mp4)
+[![iPhone 18 Pro Max lenses, original views, fused field, and matched zoom comparison](media/iphone-18-pro-max.gif)](demo.mp4)
 
 ### iPhone 17 Pro Max — Bicycle parking
 
 **14 / 24 / 100 mm.** Two views zoom into different parts of a single result: **1× → 22×** in the main-camera region and **1× → 36×** toward the bicycle saddles in the telephoto region.
 
-[![Two zoom paths across the bicycle parking scene](media/iphone-17-pro-max.gif)](media/iphone-17-pro-max.mp4)
+[![iPhone 17 Pro Max lenses and original photographs, followed by two zooms into the bicycle parking scene](media/iphone-17-pro-max.gif)](media/iphone-17-pro-max.mp4)
 
 ### vivo X200 Pro mini — Courtyard sculpture
 
 **15 / 23 / 70 mm.** From the same courtyard view, the left panel follows the white lampshades to **22×**; the right panel follows the bronze figure's face to **30×**.
 
-[![Lampshades and sculpture viewed at two magnifications](media/vivo-x200-pro-mini.gif)](media/vivo-x200-pro-mini.mp4)
+[![vivo camera module and three original photographs, followed by zooms to the lampshades and sculpture](media/vivo-x200-pro-mini.gif)](media/vivo-x200-pro-mini.mp4)
 
 ### HUAWEI Mate 80 Pro Max — Shopfront lettering
 
 **13 / 24 / 96 mm.** Both panels start at **1×**. One moves to lettering in the main-camera region at **19.2×**; the other shows individual brushstrokes in the telephoto region at **25.6×**.
 
-[![Two views of shopfront lettering](media/mate-80-pro-max.gif)](media/mate-80-pro-max.mp4)
+[![Mate 80 Pro Max camera module and three original photographs, followed by two zooms into the shopfront lettering](media/mate-80-pro-max.gif)](media/mate-80-pro-max.mp4)
 
 ## Overview
 

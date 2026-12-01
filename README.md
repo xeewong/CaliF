@@ -1,0 +1,88 @@
+# CaliF: Cross-Scale Fusion for Mobile Triple-Camera Imaging
+
+[中文](README.zh-CN.md) · [Demo](#demo) · [Dataset](#dataset-description) · [Availability](#dataset-access)
+
+## Qualitative Comparisons
+
+Click a preview to open its MP4. Focal lengths are the 35 mm equivalents recorded in the source photographs, listed as **ultra-wide / main / telephoto**. The × labels below describe magnification **within a photograph**: 1× is its full ultra-wide field, not the phone's main-camera zoom setting.
+
+### iPhone 18 Pro Max — Sports field
+
+**14 / 24 / 100 mm.** The ultra-wide photograph (left) and CaliF result (right) follow the same path. From the full view, zoom to the portrait at **41×**, return to the field, then inspect the windows at **22×** and the goal net at **21×**.
+
+[![Matched zoom on the sports field](media/iphone-18-pro-max.gif)](demo.mp4)
+
+### iPhone 17 Pro Max — Bicycle parking
+
+**14 / 24 / 100 mm.** Two views zoom into different parts of a single result: **1× → 22×** in the main-camera region and **1× → 36×** toward the bicycle saddles in the telephoto region.
+
+[![Two zoom paths across the bicycle parking scene](media/iphone-17-pro-max.gif)](media/iphone-17-pro-max.mp4)
+
+### vivo X200 Pro mini — Courtyard sculpture
+
+**15 / 23 / 70 mm.** From the same courtyard view, the left panel follows the white lampshades to **22×**; the right panel follows the bronze figure's face to **30×**.
+
+[![Lampshades and sculpture viewed at two magnifications](media/vivo-x200-pro-mini.gif)](media/vivo-x200-pro-mini.mp4)
+
+### HUAWEI Mate 80 Pro Max — Shopfront lettering
+
+**13 / 24 / 96 mm.** Both panels start at **1×**. One moves to lettering in the main-camera region at **19.2×**; the other shows individual brushstrokes in the telephoto region at **25.6×**.
+
+[![Two views of shopfront lettering](media/mate-80-pro-max.gif)](media/mate-80-pro-max.mp4)
+
+## Overview
+
+CaliF presents a scene as one zoomable photograph. The full view shows the surroundings; zooming in reveals details such as a face across a playing field or lettering on a distant sign. The clips above are camera moves over still photographs, not recordings of moving scenes.
+
+## DEMO
+
+[Watch the full iPhone 18 Pro Max comparison (MP4)](demo.mp4) · [iPhone 17 Pro Max](media/iphone-17-pro-max.mp4) · [vivo X200 Pro mini](media/vivo-x200-pro-mini.mp4) · [HUAWEI Mate 80 Pro Max](media/mate-80-pro-max.mp4)
+
+## Dataset Description
+
+The still collection contains **150 scene triplets (450 photographs)** from five smartphones. Each triplet shows one scene through three rear cameras. The plate shows three different captures per phone. Read each group of three from left to right: ultra-wide, main, telephoto.
+
+![Fifteen scene triplets from five phones. Each group shows the three camera views.](media/capture-atlas.jpg)
+
+### Capture profile
+
+Each phone contributes its own set of scenes. The complete camera views show how the same subject changes in scale from one lens to the next.
+
+### Environmental diversity
+
+| Setting | Visible in the photo collection |
+|---|---|
+| Sports grounds and open spaces | Field markings, goal nets and distant people |
+| Streets and courtyards | Building facades, vegetation, bicycles and shopfronts |
+| Interiors | Corridors, door frames and objects at different distances |
+
+### Device composition
+
+| Smartphone | Still-photo triplets |
+|:---|---:|
+| iPhone 18 Pro Max | 42 |
+| iPhone 17 Pro Max | 34 |
+| iPhone 17 Pro | 18 |
+| vivo X200 Pro mini | 22 |
+| HUAWEI Mate 80 Pro Max | 34 |
+| **Total** | **150** |
+
+### 1. Photographs
+
+The three photographs in each set retain the fields of view of the original cameras. Only reduced-size examples are shown here.
+
+### 2. Calibration photographs
+
+A separate collection contains **714 calibration photographs**, counted independently of the 450 scene photographs.
+
+### 3. Additional recordings
+
+The iPhone 18 Pro Max collection also includes **13 three-camera recordings (39 clips)**, including five nighttime sets, and **28 separate calibration triplets (84 frames)** for the 1080p configuration.
+
+## Dataset Access
+
+**Pending release.** The dataset will be made available after formal acceptance of the paper.
+
+## Contact
+
+## Citation

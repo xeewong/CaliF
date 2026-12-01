@@ -1,0 +1,16 @@
+# Only the reviewed showcase files can be added by default.
+/*
+!/.gitignore
+!/README.md
+!/README.zh-CN.md
+!/demo.mp4
+!/media/
+/media/*
+!/media/capture-atlas.jpg
+!/media/iphone-18-pro-max.gif
+!/media/iphone-17-pro-max.gif
+!/media/vivo-x200-pro-mini.gif
+!/media/mate-80-pro-max.gif
+!/media/iphone-17-pro-max.mp4
+!/media/vivo-x200-pro-mini.mp4
+!/media/mate-80-pro-max.mp4

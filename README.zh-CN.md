@@ -1,6 +1,6 @@
-# CaliF：面向手机三摄的跨尺度图像融合
+# CaLiF：标定引导的手机三摄原生采样密度融合
 
-[English](README.md) · [完整演示](#demo) · [数据集介绍](#数据集介绍) · [共享计划](#数据集共享)
+[English](README.md) · [完整演示](#demo) · [数据集介绍](#数据集介绍) · [数据集申请](#数据集共享) · [联系方式](#联系方式)
 
 ## 效果对比
 
@@ -81,8 +81,19 @@ iPhone 18 Pro Max 另有 **13 组三路录像（39 段）**，其中 5 组为夜
 
 ## 数据集共享
 
-**待公开。论文正式接收后开放数据集。**
+**论文正式接收后开放申请。** CaLiF 数据集的版权归[凤凰眼视觉团队](https://www.phoenix-eye.com/)所有。如需使用，请将姓名、所属单位和研究用途发送至李静的邮箱 [jinglixd@mail.xidian.edu.cn](mailto:jinglixd@mail.xidian.edu.cn)。取得书面授权后，方可在获批的非商业研究范围内使用。禁止商用；未经团队书面许可，不得转发数据集或建立公开镜像。
 
 ## 联系方式
 
-## 引用
+- [团队介绍](https://www.phoenix-eye.com/)
+- 通讯作者：李静 · [jinglixd@mail.xidian.edu.cn](mailto:jinglixd@mail.xidian.edu.cn)
+
+如在论文中使用本数据集，请引用：
+
+```bibtex
+@misc{calif,
+  title  = {{CaLiF}: Calibration-Guided Native-Density Fusion for Smartphone Triple-Camera Imaging},
+  url    = {https://github.com/xeewong/CaliF/},
+  author = {Xi Wang and Jing Li and Ning Geng and Weihua Zhang and Yidan Zhang and Tao Yang}
+}
+```

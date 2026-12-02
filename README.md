@@ -1,6 +1,6 @@
-# CaliF: Cross-Scale Fusion for Mobile Triple-Camera Imaging
+# CaLiF: Calibration-Guided Native-Density Fusion for Smartphone Triple-Camera Imaging
 
-[中文](README.zh-CN.md) · [Demo](#demo) · [Dataset](#dataset-description) · [Availability](#dataset-access)
+[中文](README.zh-CN.md) · [Demo](#demo) · [Dataset](#dataset-description) · [Dataset access](#dataset-access) · [Contact](#contact)
 
 ## Qualitative Comparisons
 
@@ -81,8 +81,19 @@ The iPhone 18 Pro Max collection also includes **13 three-camera recordings (39 
 
 ## Dataset Access
 
-**Pending release.** The dataset will be made available after formal acceptance of the paper.
+**Access by request after the paper is accepted.** The [Phoenix-Eye team](https://www.phoenix-eye.com/) holds the copyright to the CaLiF dataset. To request access, email Jing Li at [jinglixd@mail.xidian.edu.cn](mailto:jinglixd@mail.xidian.edu.cn) with your name, affiliation, and intended research use. Written authorization is required before use and covers only the approved non-commercial research. Commercial use is prohibited. Do not redistribute the dataset or publish a mirror without the team's written permission.
 
 ## Contact
 
-## Citation
+- [Team Introduction](https://www.phoenix-eye.com/)
+- Corresponding author: Jing Li · [jinglixd@mail.xidian.edu.cn](mailto:jinglixd@mail.xidian.edu.cn)
+
+If you use the dataset in a publication, please cite:
+
+```bibtex
+@misc{calif,
+  title  = {{CaLiF}: Calibration-Guided Native-Density Fusion for Smartphone Triple-Camera Imaging},
+  url    = {https://github.com/xeewong/CaliF/},
+  author = {Xi Wang and Jing Li and Ning Geng and Weihua Zhang and Yidan Zhang and Tao Yang}
+}
+```

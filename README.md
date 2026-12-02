@@ -86,7 +86,6 @@ The iPhone 18 Pro Max collection also includes **13 three-camera recordings (39 
 ## Contact
 
 - [Team Introduction](https://www.phoenix-eye.com/)
-- Corresponding author: Jing Li · [jinglixd@mail.xidian.edu.cn](mailto:jinglixd@mail.xidian.edu.cn)
 
 If you use the dataset in a publication, please cite:
 

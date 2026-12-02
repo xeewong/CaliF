@@ -86,7 +86,6 @@ iPhone 18 Pro Max 另有 **13 组三路录像（39 段）**，其中 5 组为夜
 ## 联系方式
 
 - [团队介绍](https://www.phoenix-eye.com/)
-- 通讯作者：李静 · [jinglixd@mail.xidian.edu.cn](mailto:jinglixd@mail.xidian.edu.cn)
 
 如在论文中使用本数据集，请引用：
 

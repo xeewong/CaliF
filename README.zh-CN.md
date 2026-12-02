@@ -10,7 +10,7 @@
 
 **14 / 24 / 100 mm。** 开场用编号标出三颗镜头，沿箭头可看到各自拍下的运动场和对应的 CaliF 融合全图。随后按原 demo 的节奏，左侧广角原图与右侧融合图同步推近和平移：**41×** 看人脸、**22×** 看窗格、**21×** 看球门网线，每次换位置前都退回全景。
 
-[![iPhone 18 Pro Max 实拍模组、三摄原图、融合全图及同位置推镜对比](media/iphone-18-pro-max.webp)](demo.mp4)
+<a href="demo.mp4"><img src="media/iphone-18-pro-max.webp" width="640" alt="iPhone 18 Pro Max 实拍模组、三摄原图、融合全图及同位置推镜对比"></a>
 
 ### iPhone 17 Pro Max · 自行车停车区
 

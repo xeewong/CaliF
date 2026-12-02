@@ -10,7 +10,7 @@ Each preview starts with the phone itself. Arrows connect its three lenses to th
 
 **14 / 24 / 100 mm.** Follow the numbered lenses to the three views of the field, then to the full CaliF photograph. The comparison plays at the original demo speed: the ultra-wide photograph (left) and the fused view (right) zoom and pan together across the portrait at **41×**, the windows at **22×**, and the goal net at **21×**. Both views return to the full field between stops.
 
-<a href="demo.mp4"><img src="media/iphone-18-pro-max.webp" width="640" alt="iPhone 18 Pro Max lenses, original views, fused field, and matched zoom comparison"></a>
+<a href="demo.mp4"><picture><source type="image/avif" srcset="media/iphone-18-pro-max-hd.avif"><img src="media/iphone-18-pro-max.webp" width="640" alt="iPhone 18 Pro Max lenses, original views, fused field, and matched zoom comparison"></picture></a>
 
 ### iPhone 17 Pro Max — Bicycle parking
 

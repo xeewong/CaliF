@@ -93,6 +93,6 @@ If you use the dataset in a publication, please cite:
 @misc{calif,
   title  = {{CaLiF}: Calibration-Guided Native-Density Fusion for Smartphone Triple-Camera Imaging},
   url    = {https://github.com/xeewong/CaliF/},
-  author = {Xi Wang and Jing Li and Ning Geng and Weihua Zhang and Yidan Zhang and Tao Yang}
+  author = {Xi Wang and Jing Li and Ning Geng and Weihua Zhang and Yidan Zhang and Shujun Liu and Cong Xue and Tao Yang}
 }
 ```

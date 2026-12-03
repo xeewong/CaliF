@@ -93,6 +93,6 @@ iPhone 18 Pro Max 另有 **13 组三路录像（39 段）**，其中 5 组为夜
 @misc{calif,
   title  = {{CaLiF}: Calibration-Guided Native-Density Fusion for Smartphone Triple-Camera Imaging},
   url    = {https://github.com/xeewong/CaliF/},
-  author = {Xi Wang and Jing Li and Ning Geng and Weihua Zhang and Yidan Zhang and Tao Yang}
+  author = {Xi Wang and Jing Li and Ning Geng and Weihua Zhang and Yidan Zhang and Shujun Liu and Cong Xue and Tao Yang}
 }
 ```
